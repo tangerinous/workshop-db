@@ -1,0 +1,12 @@
+version: "3.8"
+
+services:
+  postgres:
+    image: chaava01/postgres-marketplace:1.0
+    ports:
+      - "5432:5432"
+
+  mongo:
+    image: chaava01/mongo-marketplace:1.0
+    ports:
+      - "27017:27017"
